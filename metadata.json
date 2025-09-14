@@ -1,0 +1,5 @@
+{
+  "name": "Goetia: The Digital Grimoire",
+  "description": "An interactive digital grimoire based on 'The Lesser Key of Solomon'. Browse the 72 spirits of the Goetia and consult them for cryptic wisdom using the power of the Gemini API.",
+  "requestFramePermissions": []
+}

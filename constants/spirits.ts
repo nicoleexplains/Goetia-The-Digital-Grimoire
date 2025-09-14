@@ -1,0 +1,81 @@
+import { Spirit } from '../types';
+import { 
+    BaelSigil, 
+    AgaresSigil, 
+    VassagoSigil, 
+    SamiginaSigil, 
+    MarbasSigil,
+    PaimonSigil,
+    AsmodaySigil,
+    BelialSigil,
+    PlaceholderSigil
+} from '../components/icons/Sigils';
+
+export const spirits: Spirit[] = [
+  {
+    id: 1,
+    name: "Bael",
+    rank: "King",
+    legions: 66,
+    description: "The First Principal Spirit is a King ruling in the East, called Bael. He maketh thee to go Invisible. He ruleth over 66 Legions of Infernal Spirits. He appeareth in divers shapes, sometimes like a Cat, sometimes like a Toad, and sometimes like a Man, and sometimes all these forms at once. He speaketh hoarsely.",
+    sigil: BaelSigil,
+  },
+  {
+    id: 2,
+    name: "Agares",
+    otherNames: "Agreas",
+    rank: "Duke",
+    legions: 31,
+    description: "The Second Spirit is a Duke called Agreas, or Agares. He is under the Power of the East, and cometh up in the form of an old fair Man, riding upon a Crocodile, carrying a Goshawk upon his fist, and yet mild in appearance. He maketh them to run that stand still, and bringeth back runaways. He teaches all Languages or Tongues presently. He hath power also to destroy Dignities both Spiritual and Temporal, and causeth Earthquakes. He was of the Order of Virtues.",
+    sigil: AgaresSigil,
+  },
+  {
+    id: 3,
+    name: "Vassago",
+    rank: "Prince",
+    legions: 26,
+    description: "The Third Spirit is a Mighty Prince, being of the same nature as Agares. He is called Vassago. This Spirit is of a Good Nature, and his office is to declare things Past and to Come, and to discover all things Hid or Lost.",
+    sigil: VassagoSigil,
+  },
+  {
+    id: 4,
+    name: "Samigina",
+    otherNames: "Gamigin",
+    rank: "Marquis",
+    legions: 30,
+    description: "The Fourth Spirit is Samigina, a Great Marquis. He appeareth in the form of a little Horse or Ass, and then into Human shape doth he change himself at the request of the Master. He speaketh with a hoarse voice. He ruleth over 30 Legions of Inferiors. He teaches all Liberal Sciences, and giveth account of Dead Souls that died in sin.",
+    sigil: SamiginaSigil,
+  },
+   {
+    id: 5,
+    name: "Marbas",
+    rank: "President",
+    legions: 36,
+    description: "The fifth Spirit is Marbas. He is a Great President, and appeareth at first in the form of a Great Lion, but afterwards, at the request of the Master, he putteth on Human Shape. He answereth truly of things Hidden or Secret. He causeth Diseases and cureth them. Again, he giveth great Wisdom and Knowledge in Mechanical Arts; and can change men into other shapes.",
+    sigil: MarbasSigil,
+  },
+  {
+    id: 9,
+    name: "Paimon",
+    rank: "King",
+    legions: 200,
+    description: "The Ninth Spirit in this Order is Paimon, a Great King, and very obedient unto LUCIFER. He appeareth in the form of a Man sitting upon a Dromedary with a Crown most glorious upon his head. He can teach all Arts and Sciences, and other secret things. He giveth good Familiars.",
+    sigil: PaimonSigil,
+  },
+  {
+    id: 32,
+    name: "Asmoday",
+    rank: "King",
+    legions: 72,
+    description: "The Thirty-second Spirit is Asmoday, or Asmodai. He is a Great King, Strong, and Powerful. He appeareth with Three Heads, whereof the first is like a Bull, the second like a Man, and the third like a Ram. He giveth the Ring of Virtues; he teacheth the Arts of Arithmetic, Astronomy, Geometry, and all handicrafts absolutely. He showeth the place where Treasures lie, and guardeth it.",
+    sigil: AsmodaySigil,
+  },
+  {
+    id: 68,
+    name: "Belial",
+    rank: "King",
+    legions: 50,
+    description: "The Sixty-eighth Spirit is Belial. He is a Mighty and a Powerful King, and was created next after LUCIFER. He appeareth in the Form of Two Beautiful Angels sitting in a Chariot of Fire. He speaketh with a Comely Voice. His Office is to distribute Presentations and Senatorships, etc.; and to cause favour of Friends and of Foes. He giveth excellent Familiars.",
+    sigil: BelialSigil,
+  },
+];
