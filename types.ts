@@ -1,4 +1,3 @@
-
 import React from 'react';
 
 export interface Spirit {
@@ -8,5 +7,15 @@ export interface Spirit {
   rank: string;
   legions: number;
   description: string;
+  // Fix: Corrected typo from SVGSVTElement to SVGSVGElement.
   sigil: React.FC<React.SVGProps<SVGSVGElement>>;
+}
+
+export interface Consultation {
+  question: string;
+  response: string;
+}
+
+export interface HistoryLog {
+  [spiritId: number]: Consultation[];
 }

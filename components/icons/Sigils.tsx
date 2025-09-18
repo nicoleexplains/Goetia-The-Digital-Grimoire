@@ -67,6 +67,58 @@ export const MarbasSigil: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
     </svg>
 );
 
+export const ValeforSigil: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="3" {...props}>
+        <circle cx="50" cy="50" r="45" />
+        <path d="M50 15 V 85" />
+        <path d="M30 30 C 50 50, 50 50, 70 30" />
+        <path d="M30 70 C 50 50, 50 50, 70 70" />
+        <circle cx="30" cy="30" r="5" />
+        <circle cx="70" cy="30" r="5" />
+        <circle cx="30" cy="70" r="5" />
+        <circle cx="70" cy="70" r="5" />
+    </svg>
+);
+
+export const AmonSigil: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="3" {...props}>
+        <circle cx="50" cy="50" r="45" />
+        <path d="M25 75 L 75 25" />
+        <path d="M25 25 L 75 75" />
+        <path d="M50 20 V 80" />
+        <path d="M35 35 L 65 35" />
+        <path d="M35 65 L 65 65" />
+        <circle cx="50" cy="50" r="10" />
+    </svg>
+);
+
+export const BarbatosSigil: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="3" {...props}>
+        <circle cx="50" cy="50" r="45" />
+        <path d="M50 20 V 80" />
+        <path d="M20 50 H 80" />
+        <path d="M35 35 L 65 65" />
+        <path d="M65 35 L 35 65" />
+        <path d="M47 50 L 53 50 M 50 47 V 53" />
+        <path d="M50 47 L 50 53 M 47 50 H 53" transform="rotate(45 50 50)" />
+    </svg>
+);
+
+export const BuerSigil: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="3" {...props}>
+        <circle cx="50" cy="50" r="45" />
+        <circle cx="50" cy="50" r="10" />
+        <path d="M50 15 V 40" />
+        <path d="M50 85 V 60" />
+        <path d="M15 50 H 40" />
+        <path d="M85 50 H 60" />
+        <path d="M26 26 L 43 43" />
+        <path d="M74 74 L 57 57" />
+        <path d="M26 74 L 43 57" />
+        <path d="M74 26 L 57 43" />
+    </svg>
+);
+
 export const PaimonSigil: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
     <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="3" {...props}>
         <circle cx="50" cy="50" r="45" />
